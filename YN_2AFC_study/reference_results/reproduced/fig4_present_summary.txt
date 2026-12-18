@@ -1,0 +1,39 @@
+Internal difficulty = (original - 87.4743326489) / 11.1435810812.
+Coefficient and AME CSV files use original difficulty percentage points.
+AME intervals propagate fixed-effect uncertainty only.
+
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: 
+correct_response_occlusion ~ Z1 + Z2 + mean_correct_YN_LOO_signal_present +  
+    (1 | participant_id)
+   Data: data
+Control: glmerControl(optimizer = "bobyqa")
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   2092.9    2122.8   -1041.5    2082.9      2917 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.2725  0.2445  0.3160  0.3916  1.5811 
+
+Random effects:
+ Groups         Name        Variance Std.Dev.
+ participant_id (Intercept) 0.4345   0.6592  
+Number of obs: 2922, groups:  participant_id, 30
+
+Fixed effects:
+                                   Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                         2.11733    0.13681  15.477  < 2e-16 ***
+Z1                                  0.04695    0.06053   0.776  0.43798    
+Z2                                  0.50665    0.16922   2.994  0.00275 ** 
+mean_correct_YN_LOO_signal_present  0.36180    0.05171   6.996 2.63e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) Z1     Z2    
+Z1           0.017              
+Z2           0.059 -0.039       
+m__YN_LOO__  0.108 -0.012  0.058

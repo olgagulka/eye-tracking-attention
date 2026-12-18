@@ -1,0 +1,11 @@
+figure,study,panel,trial_subset,outcome,terms,loo,n,results
+3,YN_2AFC_study,a YN,all matched,correct_response_occlusion,Z1 + Z2,mean_correct_YN_LOO,6004,fig3_yn.csv
+3,YN_2AFC_study,b 2AFC,all matched,correct_response,Z1 + Z2,mean_correct_2AFC_LOO,6004,fig3_2afc.csv
+4,YN_2AFC_study,a signal present,valid hit or miss,correct_response_occlusion,Z1 + Z2,mean_correct_YN_LOO_signal_present,2922,fig4_present.csv
+4,YN_2AFC_study,b signal absent,valid correct rejection or false alarm,correct_response_occlusion,Z1 + Z2,mean_correct_YN_LOO_signal_absent,2992,fig4_absent.csv
+5,2AFC_only_study,2AFC,complete cases,accuracy,Z1 + Z2,mean_correct_2AFC_LOO,5966,fig5_2afc.csv
+S1,YN_2AFC_study,all,valid paired responses,change in correctness,YN outcome,,5870,FigureS1_table.csv
+S2,YN_2AFC_study,a YN,all matched,correct_response_occlusion,pilot_mean + group_mean,mean_correct_YN_LOO,6004,figS2_yn.csv
+S2,YN_2AFC_study,b 2AFC,all matched,correct_response,pilot_mean + group_mean,mean_correct_2AFC_LOO,6004,figS2_2afc.csv
+S3,YN_2AFC_study,all,valid YN responses,criterion,within-participant IGS and OVS splits,,5914,criterion_anova.csv
+Example,YN_2AFC_study,Witness,pilot 10,raw synchrony,pilot_mean + group_mean,,57,Witness_example.pdf
