@@ -1,0 +1,4 @@
+Panel,Predictor,AME (pp),95% CI (pp),SE (pp),p
+2AFC,Other-Viewer Synchrony,-0.312,"[-1.433, 0.809]",0.572,.585
+2AFC,Individual-to-Group Synchrony,-1.562,"[-4.253, 1.129]",1.373,.255
+2AFC,Other participants’ mean accuracy,0.770,"[0.728, 0.813]",0.022,< .001

@@ -1,24 +1,15 @@
-# macOS
-.DS_Store
+# Results written by run_all.py
+outputs/
 
-# Jupyter and Python
-.ipynb_checkpoints/
+# Python, Jupyter and R
 __pycache__/
 *.py[cod]
+.ipynb_checkpoints/
 .venv/
 venv/
-
-# R
 .Rhistory
 .RData
 .Rproj.user/
 
-# Local data and generated results
-data/*
-!data/README.md
-results/*
-!results/README.md
-
-# Temporary exports
-*.tmp
-*.log
+# macOS
+.DS_Store

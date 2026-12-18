@@ -1,0 +1,16 @@
+file,field,n,mismatches,max_abs_error
+all_movies_all_subjects_behavioral_with_synchrony.csv,movie_part,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,segment_id,6170,0,
+all_movies_all_subjects_behavioral_with_synchrony.csv,segment_label,6170,0,
+all_movies_all_subjects_behavioral_with_synchrony.csv,source_trial,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,accuracy,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,mean_correct_2AFC_LOO,6170,0,1.4210854715202004e-14
+all_movies_all_subjects_behavioral_with_synchrony.csv,n_other_2AFC_LOO,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,response_time_seconds,6170,0,5.684341886080802e-14
+all_movies_all_subjects_behavioral_with_synchrony.csv,responded,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,rt_qc_flag,6170,0,
+all_movies_all_subjects_behavioral_with_synchrony.csv,final_choice,6170,0,
+all_movies_all_subjects_behavioral_with_synchrony.csv,target_on_left,6170,0,0.0
+all_movies_all_subjects_behavioral_with_synchrony.csv,behavioral_target_image,6170,0,
+all_movies_all_subjects_behavioral_with_synchrony.csv,pilot_mean,6170,0,6.106226635438361e-16
+all_movies_all_subjects_behavioral_with_synchrony.csv,group_mean,6170,0,3.3306690738754696e-16

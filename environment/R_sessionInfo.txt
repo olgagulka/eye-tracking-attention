@@ -1,0 +1,24 @@
+R version 4.4.3 (2025-02-28)
+Platform: aarch64-apple-darwin20.0.0
+Running under: macOS 26.5.1
+
+Matrix products: default
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+tzcode source: system (macOS)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] marginaleffects_0.32.0 lme4_2.0-1             Matrix_1.7-5          
+
+loaded via a namespace (and not attached):
+ [1] backports_1.5.1   lattice_0.22-9    splines_4.4.3     generics_0.1.4   
+ [5] Rdpack_2.6.6      cli_3.6.6         nloptr_2.2.1      grid_4.4.3       
+ [9] data.table_1.18.4 reformulas_0.4.4  compiler_4.4.3    boot_1.3-32      
+[13] rbibutils_2.4.1   tools_4.4.3       checkmate_2.3.4   nlme_3.1-169     
+[17] minqa_1.2.8       Rcpp_1.1.1-1.1    rlang_1.2.0       MASS_7.3-65      
+[21] insight_1.5.1    
