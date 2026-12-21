@@ -1,0 +1,27 @@
+participant,movie,movie_part,status
+sub_02,witness,2,Excluded part
+sub_04,guest,2,Excluded part
+sub_04,witness,1,Excluded part
+sub_04,witness,2,Excluded part
+sub_05,prayer,1,No synchrony
+sub_05,prayer,2,No synchrony
+sub_11,guest,1,Excluded part
+sub_11,guest,2,Excluded part
+sub_11,sprout,1,Excluded part
+sub_12,guest,1,No synchrony
+sub_13,prayer,1,Excluded part
+sub_13,prayer,2,No synchrony
+sub_14,witness,1,No synchrony
+sub_14,witness,2,Excluded part
+sub_15,guest,1,No task file
+sub_15,guest,2,Excluded part
+sub_15,witness,1,Excluded part
+sub_15,witness,2,Excluded part
+sub_21,prayer,1,Excluded part
+sub_24,witness,1,No synchrony
+sub_24,witness,2,Excluded part
+sub_25,prayer,1,Excluded part
+sub_28,prayer,1,Excluded part
+sub_28,prayer,2,Excluded part
+sub_31,prayer,1,Excluded part
+sub_31,prayer,2,Excluded part

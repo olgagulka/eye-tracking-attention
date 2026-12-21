@@ -1,9 +1,4 @@
-jupyter
-matplotlib
-numpy
-opencv-python
-pandas
-PsychoPy
-pymediainfo
-rpy2
-scipy
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+matplotlib==3.10.6

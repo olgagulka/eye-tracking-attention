@@ -1,0 +1,86 @@
+location,variable,definition,units_or_codes
+all,participant,Pseudonymous participant within study,pilot_NN or sub_NN
+trials,participant_id,Study-specific participant key,integer pilot number or sub_NN
+all,movie,Movie identifier,guest prayer sprout witness
+all,movie_part,Movie part,1 or 2
+primary/eye_tracking,tick,Device tick minus first tick,100 ns
+primary/eye_tracking,FPOGX,Horizontal recorded gaze coordinate before filtering,normalized
+primary/eye_tracking,FPOGY,Vertical recorded gaze coordinate before filtering,normalized
+primary/timing_logs,onset_tick,Movie onset relative to first sample using device tick units,100 ns
+metadata/recording_manifest,status,Inclusion decision for one recording,see study README
+metadata/recording_manifest,source,Source export basename,User 0 or User 1 all gaze
+metadata/recording_manifest,file,Local primary gaze filename,blank when unavailable
+metadata/recording_manifest,rows,All untrimmed gaze rows,samples
+metadata/recording_manifest,first_row,Index of first retained sample,zero based
+metadata/recording_manifest,first_tick,Recording-relative first retained tick,100 ns
+metadata/recording_manifest,keep_rows,Historical or duration-derived alignment check,samples
+metadata/recording_manifest,delay_ticks,Time from movie onset to late start,100 ns
+metadata/recording_manifest,video_seconds,Nominal part duration,seconds
+metadata/recording_manifest,trim_seconds,End of analysis window in part time,seconds
+metadata/segment_annotations,target_image,Filename of matching image,basename
+metadata/segment_annotations,segment_start_sec,Annotated scene start,seconds
+metadata/segment_annotations,segment_end_sec,Annotated scene end,seconds
+metadata/segment_annotations,match_timestamp_sec,Center of gaze window within part,seconds
+metadata/stimulus_crosswalk,matching_image,Matching frame in main image audit,basename
+metadata/stimulus_crosswalk,behavior_image,Matching content in main or corrected control join key,basename
+metadata/stimulus_crosswalk,behavior_num,Main task frame number from image audit,integer
+metadata/stimulus_crosswalk,same_bytes,Main matching and corresponding task images have identical bytes,Boolean
+primary/behavior,trial,Task trial number in original file,one based
+primary/behavior,image1,Original target image,basename
+primary/behavior,stim_onset_yn_s,YN stimulus onset from first trial,seconds
+primary/behavior,response_occlusion_time_s,YN response from first trial,seconds
+primary/behavior,stim_onset_afc_s,2AFC stimulus onset from first trial,seconds
+primary/behavior,final_choice_s,2AFC response from first trial,seconds
+behavior,response_occlusion,YN response,left Yes or right No or no_response
+behavior,final_choice,2AFC response,left or right or no_final_choice
+behavior,correct_response_occlusion,Recorded YN correctness,1 correct or 0 otherwise
+behavior,correct_response,Recorded 2AFC correctness,1 correct or 0 otherwise
+behavior,target_on_left,Target appears on left in 2AFC,Boolean
+behavior,occluded_image,Side occluded in YN,left or right
+intermediate/gaze_qc,n,Samples in aligned stream,count
+intermediate/gaze_qc,first_s,First aligned sample,seconds
+intermediate/gaze_qc,last_s,Last aligned sample,seconds
+intermediate/gaze_qc,invalid_x,Invalid x samples before interpolation,fraction
+intermediate/gaze_qc,invalid_y,Invalid y samples before interpolation,fraction
+intermediate/synchrony,samples,Samples after window assignment,count
+intermediate/synchrony,individual_pairs,Pairs contributing to IGS,count
+intermediate/synchrony,other_pairs,Pairs contributing to OVS,count
+trials,segment_num,Ordinal index of annotation within movie,one based
+trials,segment_id,Segment number with seg prefix,text
+trials,segment_label,Zero-padded segment label,text
+trials,source_trial,Control task trial before mapping,one based
+trials,behavioral_target_image,Control task target filename,basename
+trials,pilot_mean,Original individual-to-group synchrony,mean Pearson r
+trials,group_mean,Original other-viewer synchrony,mean Pearson r
+trials,YN_RT,YN response minus YN onset,seconds
+trials,AFC_RT,2AFC response minus 2AFC onset,seconds
+trials,accuracy,Control 2AFC correctness,1 correct or 0 otherwise
+trials,response_time_seconds,Control 2AFC response latency,seconds
+trials,responded,Valid left or right choice,Boolean
+trials,rt_qc_flag,Control response latency flag,ok or no_response or very_fast_lt_0.100s
+trials,sum_correct_2AFC,Correct responses including own score,count
+trials,sum_correct_YN,Correct responses including own score,count
+trials,n_participants,Participants contributing to trial including self,count
+trials,n_other_2AFC_LOO,Control peers with behavioral data,count
+trials,mean_correct_YN_LOO,YN peer accuracy,percent except signal-present snapshot proportion
+trials,mean_correct_2AFC_LOO,2AFC peer accuracy,percent except signal-present snapshot proportion
+trials,signal_present,Hit or miss score,1 hit or 0 miss or missing
+trials,signal_absent,Correct rejection or false alarm score,1 correct rejection or 0 false alarm or missing
+trials,sum_hits_SP,Hits in signal-present condition,count
+trials,n_participants_SP,Valid signal-present responses,count
+trials,sum_CR_SA,Correct rejections in signal-absent condition,count
+trials,n_participants_SA,Valid signal-absent responses,count
+trials,mean_correct_YN_LOO_signal_present,Correct responses among other signal-present participants,percent
+trials,mean_correct_YN_LOO_signal_absent,Correct responses among other signal-absent participants,percent
+models,Z1,OVS half-sum of the two standardized measures,dimensionless
+models,Z2,IGS half-difference of standardized IGS minus standardized OVS,dimensionless
+models,AME,Average marginal effect per predictor unit,probability change
+models,CI_low,Lower 95 percent confidence limit,probability change
+models,CI_high,Upper 95 percent confidence limit,probability change
+models,SE,Standard error of AME,probability units
+models,p_value,Two-sided test of zero AME,probability
+tables,pp,Displayed AME or uncertainty multiplied by 100,percentage points
+criterion,criterion,Response criterion from log-linear adjusted rates,standard normal units
+criterion,SEM,Standard error across participants,criterion units
+criterion,p_holm,Holm-adjusted p for the family of four simple effects,probability
+all,blank,Missing value or field not applicable,NA

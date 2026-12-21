@@ -1,0 +1,23 @@
+participant,movie,movie_part,status
+pilot_08,guest,1,Excluded participant
+pilot_08,guest,2,Excluded participant
+pilot_08,prayer,1,Excluded participant
+pilot_08,prayer,2,Excluded participant
+pilot_08,sprout,1,Excluded participant
+pilot_08,sprout,2,Excluded participant
+pilot_08,witness,1,Excluded participant
+pilot_08,witness,2,Excluded participant
+pilot_13,guest,1,Excluded participant
+pilot_13,guest,2,Excluded participant
+pilot_13,prayer,1,Excluded participant
+pilot_13,prayer,2,Excluded participant
+pilot_13,sprout,1,Excluded participant
+pilot_13,sprout,2,Excluded participant
+pilot_13,witness,1,Excluded participant
+pilot_13,witness,2,Excluded participant
+pilot_14,prayer,1,Excluded movie
+pilot_14,prayer,2,Excluded movie
+pilot_15,guest,1,Excluded movie
+pilot_15,guest,2,Excluded movie
+pilot_16,witness,1,Excluded movie
+pilot_16,witness,2,Excluded movie
