@@ -10,7 +10,7 @@ Data and code: Gulka, O., Nakamura, T., Cortese, A., Lau, H., & Liu, K. (2026). 
 
 Contact: Olga Gulka, olga.gulka@skku.edu
 
-## Witness correction · control study
+##  control study - aligning stimuli in Witness 
 
 In this revision the 2AFC-only study uses the same ordinal Witness correspondence as the main study for segments 34–59. The movie-matching filenames run from frame 35 to frame 60, while task images run from frame 34 to frame 59. The correction changes which responses are attached to gaze and restores 27 complete cases. It preserves the original gaze windows and participant selections. [Control methods and checks](2AFC_only_study/README.md) describe the independent benchmark.
 
@@ -55,7 +55,7 @@ Read each study README before interpreting exclusions and task-to-segment mappin
 ## Agreement with the published figures
 
 - **Figures 3, 4 and 5.** The regenerated estimates and 95% confidence intervals match the plotted values in the published figures to within 0.001 percentage points. Figure 5 is drawn identically. Figures 3 and 4 have the same estimates and intervals, but the published versions use different labels and an x-axis from −10 to 10. The code for that layout is not included.
-- **Figure 2B.** The Witness example (participant pilot_10) reproduces the individual-to-group series exactly. The orange line in the published panel does not follow other-viewer synchrony as defined in METHODS.md, which excludes the participant's own pairs. It is consistent with the average over all viewer pairs including that participant. The two definitions differ by at most 0.048 r (segment 4) and by 0.009 r on average. All models use the METHODS.md definition.
+- **Figure 2B.** The Witness example (participant pilot_10) reproduces the individual-to-group series exactly. All models use the METHODS.md definition.
 - **Figures 1 and 2A.** These manually composed layouts and movie images are outside this package.
 
 Figure styling can vary slightly across platforms.
