@@ -1,4 +1,4 @@
-Internal difficulty = (original - 82.0453031312) / 16.7487317096.
+Internal difficulty = (original - 82.6787512588) / 16.4064574119.
 Coefficient and AME CSV files use original difficulty percentage points.
 AME intervals propagate fixed-effect uncertainty only.
 
@@ -11,28 +11,28 @@ correct_response ~ Z1 + Z2 + mean_correct_2AFC_LOO + (1 | participant_id)
 Control: glmerControl(optimizer = "bobyqa")
 
       AIC       BIC    logLik -2*log(L)  df.resid 
-   4899.0    4932.5   -2444.5    4889.0      5999 
+   4771.0    4804.5   -2380.5    4761.0      5953 
 
 Scaled residuals: 
     Min      1Q  Median      3Q     Max 
--4.6043  0.2482  0.3172  0.4225  2.1114 
+-4.6888  0.2486  0.3149  0.4131  2.1518 
 
 Random effects:
  Groups         Name        Variance Std.Dev.
- participant_id (Intercept) 0.0908   0.3013  
-Number of obs: 6004, groups:  participant_id, 30
+ participant_id (Intercept) 0.09263  0.3044  
+Number of obs: 5958, groups:  participant_id, 30
 
 Fixed effects:
                       Estimate Std. Error z value Pr(>|z|)    
-(Intercept)            1.76586    0.06826  25.869   <2e-16 ***
-Z1                    -0.03264    0.03835  -0.851    0.395    
-Z2                    -0.07658    0.11277  -0.679    0.497    
-mean_correct_2AFC_LOO  0.87687    0.03383  25.917   <2e-16 ***
+(Intercept)            1.80960    0.06911  26.185   <2e-16 ***
+Z1                    -0.03387    0.03903  -0.868    0.385    
+Z2                    -0.09561    0.11483  -0.833    0.405    
+mean_correct_2AFC_LOO  0.86394    0.03398  25.424   <2e-16 ***
 ---
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
 Correlation of Fixed Effects:
             (Intr) Z1     Z2    
 Z1          -0.024              
-Z2          -0.010  0.029       
-m__2AFC_LOO  0.237 -0.033 -0.005
+Z2          -0.014  0.035       
+m__2AFC_LOO  0.238 -0.042 -0.003

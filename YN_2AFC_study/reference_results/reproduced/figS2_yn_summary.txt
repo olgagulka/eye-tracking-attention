@@ -1,4 +1,4 @@
-Internal difficulty = (original - 66.3391072618) / 15.6955594137.
+Internal difficulty = (original - 67.3486641867) / 15.7749958715.
 Coefficient and AME CSV files use original difficulty percentage points.
 AME intervals propagate fixed-effect uncertainty only.
 
@@ -12,28 +12,28 @@ correct_response_occlusion ~ pilot_mean + group_mean + mean_correct_YN_LOO +
 Control: glmerControl(optimizer = "bobyqa")
 
       AIC       BIC    logLik -2*log(L)  df.resid 
-   7302.2    7335.7   -3646.1    7292.2      5999 
+   7097.8    7131.2   -3543.9    7087.8      5909 
 
 Scaled residuals: 
     Min      1Q  Median      3Q     Max 
--2.8687 -1.0753  0.5302  0.7107  1.7053 
+-2.7025 -1.0756  0.5192  0.6977  1.7155 
 
 Random effects:
  Groups         Name        Variance Std.Dev.
- participant_id (Intercept) 0.0562   0.2371  
-Number of obs: 6004, groups:  participant_id, 30
+ participant_id (Intercept) 0.05897  0.2428  
+Number of obs: 5914, groups:  participant_id, 30
 
 Fixed effects:
                     Estimate Std. Error z value Pr(>|z|)    
-(Intercept)          0.73615    0.07599   9.688  < 2e-16 ***
-pilot_mean           0.52856    0.18031   2.931  0.00337 ** 
-group_mean          -0.55196    0.22164  -2.490  0.01276 *  
-mean_correct_YN_LOO  0.52181    0.02916  17.894  < 2e-16 ***
+(Intercept)          0.79065    0.07750  10.202   <2e-16 ***
+pilot_mean           0.46279    0.18399   2.515   0.0119 *  
+group_mean          -0.49471    0.22582  -2.191   0.0285 *  
+mean_correct_YN_LOO  0.53454    0.02964  18.037   <2e-16 ***
 ---
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
 Correlation of Fixed Effects:
             (Intr) plt_mn grp_mn
-pilot_mean  -0.029              
-group_mean  -0.431 -0.782       
-mn_c_YN_LOO  0.050  0.020 -0.008
+pilot_mean  -0.031              
+group_mean  -0.427 -0.784       
+mn_c_YN_LOO  0.052  0.015 -0.001
