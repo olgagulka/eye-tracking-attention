@@ -106,6 +106,11 @@ def check_supplement(base,dest):
     ref = ref.set_index(keys).sort_index()
     pd.testing.assert_frame_equal(rebuilt[ref.columns],ref,rtol=0,atol=1e-10,check_dtype=False)
     print(f"Matched all {len(ref)} participant-by-bin records in the original criterion table.")
+    keys = ["estimate","SE","p"]
+    a, b = [pd.read_csv(d/"signal_interaction.csv").set_index("term") for d in (base/"reference_results",dest)]
+    if not a.index.equals(b.index) or not np.allclose(a[keys],b[keys],rtol=0,atol=.0005):
+        raise ValueError("The IGS by signal interaction model differs from its reference.")
+    print("IGS by signal interaction model passed.")
     switches = pd.read_csv(dest/"FigureS1_table.csv")
     stats = pd.read_csv(dest/"criterion_anova.csv")
     low = pd.read_csv(dest/"S3_notebook_ties_low/criterion_anova.csv")

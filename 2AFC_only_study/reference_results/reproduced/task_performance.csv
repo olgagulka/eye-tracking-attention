@@ -1,0 +1,2 @@
+task,participants,trials,answered,nonresponses,nonresponse_pct,mean_accuracy,sd_accuracy
+2AFC,32,6170,5671,499,8.087520259319286,78.82116988360954,4.793558915526937

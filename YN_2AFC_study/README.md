@@ -22,7 +22,7 @@ The stimulus crosswalk records comparisons of the historical matching images and
 
 ## Checks
 
-The derived table has 6,004 rows across Guest (870), Prayer (1,537), Sprout (1,950) and Witness (1,647). It includes 90 YN and 46 2AFC nonresponses coded incorrect. The valid signal subsets contain 2,922 signal-present and 2,992 signal-absent trials. The paired-response analysis contains 5,870 trials.
+The derived table has 6,004 rows across Guest (870), Prayer (1,537), Sprout (1,950) and Witness (1,647). It includes 90 YN and 46 2AFC nonresponses coded incorrect. The models exclude them, leaving 5,914 YN and 5,958 2AFC trials. The valid signal subsets contain 2,922 signal-present and 2,992 signal-absent trials. The paired-response analysis contains 5,870 trials.
 
 The three supplied analysis-ready files are preserved. The signal-absent file contains the full set of covariates. In the signal-present file only, the two unconditional LOO columns use proportions. Validation converts the corresponding regenerated values for this comparison only. Conditional LOO is expressed as percentages throughout.
 

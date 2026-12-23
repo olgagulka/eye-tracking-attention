@@ -60,6 +60,26 @@ def forest(dest, name, models, raw=False):
         dest / (name+"_table.csv"), index=False)
 
 
+def task_performance(df, dest, main):
+    """Participant accuracy over answered trials. Nonresponses are counted separately."""
+    tasks = [("2AFC","correct_response" if main else "accuracy","final_choice")]
+    if main:
+        tasks.insert(0,("YN","correct_response_occlusion","response_occlusion"))
+    rows, scores = [], {}
+    for task, outcome, response in tasks:
+        ok = df[response].isin(["left","right"])
+        acc = 100*df[ok].groupby("participant_id")[outcome].mean()
+        scores[task] = acc
+        rows.append(dict(task=task, participants=len(acc), trials=len(df), answered=int(ok.sum()),
+                         nonresponses=int((~ok).sum()), nonresponse_pct=100*(~ok).mean(),
+                         mean_accuracy=acc.mean(), sd_accuracy=acc.std()))
+    pd.DataFrame(rows).to_csv(dest/"task_performance.csv",index=False)
+    if main:
+        t = stats.ttest_rel(scores["2AFC"], scores["YN"])
+        pd.DataFrame([dict(test="2AFC minus YN", t=t.statistic, df=len(scores["YN"])-1,
+                           p=t.pvalue)]).to_csv(dest/"task_performance_ttest.csv",index=False)
+
+
 def yn_trials(df):
     a = df.loc[df.response_occlusion.isin(["left","right"]) &
                df.correct_response_occlusion.isin([0,1])].copy()
@@ -191,6 +211,7 @@ def synchrony_example(trials,dest):
 
 
 def draw(trials, dest, main):
+    task_performance(trials,dest,main)
     if main:
         forest(dest,"Figure3",[("YN","fig3_yn"),("2AFC","fig3_2afc")])
         forest(dest,"Figure4",[("Signal present","fig4_present"),("Signal absent","fig4_absent")])
